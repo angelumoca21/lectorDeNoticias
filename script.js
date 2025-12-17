@@ -17,9 +17,9 @@ function nuevaNoticia(){
             imagen.src = data.articles[numeroAleatorio].urlToImage;
         })
         .catch(error=>{
-            console.error('Error',error);
-            tituloNoticia.innerText = "Hay algún con la solicitud a NewsAPI.";}
+            tituloNoticia.innerText = "Hay algún error con la solicitud a NewsAPI.";}
         );
 }
+
 
 window.onload = nuevaNoticia();
