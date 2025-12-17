@@ -16,8 +16,10 @@ function nuevaNoticia(){
             linkOriginal.target = "_blank";
             imagen.src = data.articles[numeroAleatorio].urlToImage;
         })
-        .catch(error=>console.error('Error',error)
-    );
+        .catch(error=>{
+            console.error('Error',error);
+            tituloNoticia.innerText = "Hay algún con la solicitud a NewsAPI.";}
+        );
 }
 
 window.onload = nuevaNoticia();
